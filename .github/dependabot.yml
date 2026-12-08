@@ -18,13 +18,6 @@ updates:
         update-types:
           - minor
           - patch
-    ignore:
-      # rusqlite >=0.40 pulls libsqlite3-sys >=0.38, whose build script
-      # uses the nightly-only `cfg_select` feature — fails on stable and
-      # on MSRV 1.88 (see closed PR #24, 2026-07-06). Remove this once
-      # libsqlite3-sys ships a stable-compatible release.
-      - dependency-name: "rusqlite"
-        versions: [">=0.40"]
 
   - package-ecosystem: npm
     directory: /

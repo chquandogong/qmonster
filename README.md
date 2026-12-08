@@ -14,7 +14,7 @@
   <a href="https://www.npmjs.com/package/qmonster"><img alt="npm version" src="https://img.shields.io/npm/v/qmonster?label=npm"></a>
   <a href="https://github.com/chquandogong/qmonster/pkgs/npm/qmonster"><img alt="GitHub Packages mirror" src="https://img.shields.io/badge/GitHub%20Packages-%40chquandogong%2Fqmonster-2f81f7?logo=github"></a>
   <a href="LICENSE"><img alt="License" src="https://img.shields.io/github/license/chquandogong/qmonster"></a>
-  <img alt="Rust 1.88+" src="https://img.shields.io/badge/Rust-1.88%2B-b7410e?logo=rust">
+  <img alt="Rust 1.89+" src="https://img.shields.io/badge/Rust-1.89%2B-b7410e?logo=rust">
   <img alt="tmux" src="https://img.shields.io/badge/tmux-observe--first-1bb91f">
 </p>
 
@@ -36,7 +36,7 @@ taking destructive action by default.
 | ------------------- | ------------------------------------------------------ |
 | Release             | `v3.2.0`                                               |
 | npm                 | `qmonster@3.2.0`                                       |
-| Rust                | `1.88+`                                                |
+| Rust                | `1.89+`                                                |
 | Runtime version     | `git describe --tags --always --dirty` from `build.rs` |
 | Cargo crate version | `3.2.0`                                                |
 
@@ -65,7 +65,7 @@ intent.
 ## Quick Start
 
 **Install** — pick one. Either path needs a working Rust toolchain
-(`rustc 1.88+`) because the npm package compiles the binary on first run.
+(`rustc 1.89+`) because the npm package compiles the binary on first run.
 
 ```bash
 # 1) From npmjs (recommended for operators)
