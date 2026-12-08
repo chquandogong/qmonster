@@ -11,7 +11,7 @@ timeline:
     semantic_version: "1.0.0"
     change_sequence: 1
     date: "2026-04-20"
-    author: "CHENGHAO QUAN (chquan@dogu.xyz)"
+    author: "CHENGHAO QUAN (113410044+chquandogong@users.noreply.github.com)"
     contributors:
       - "Claude Code (main pane)"
     change_type: "initial"
@@ -95,7 +95,7 @@ timeline:
     contributors:
       - "Codex (codex:1:review, r1 cross-check)"
       - "Gemini (gemini:1:research, r1 research/policy/safety)"
-      - "CHENGHAO QUAN (chquan@dogu.xyz, operator)"
+      - "CHENGHAO QUAN (113410044+chquandogong@users.noreply.github.com, operator)"
     change_type: "reconciliation"
     motivation_type: "reviewer-driven"
     persistence: "permanent"
@@ -206,7 +206,7 @@ timeline:
     date: "2026-04-20"
     author: "Claude Code (claude:1:main, Opus 4.7 1M)"
     contributors:
-      - "CHENGHAO QUAN (chquan@dogu.xyz, approved the Phase-1 gate)"
+      - "CHENGHAO QUAN (113410044+chquandogong@users.noreply.github.com, approved the Phase-1 gate)"
     change_type: "feat"
     motivation_type: "implementation"
     persistence: "permanent"
@@ -609,7 +609,7 @@ timeline:
     contributors:
       - "Codex (codex:1:review, Phase-3A design review)"
       - "Gemini (gemini:1:research, Phase-3A design review)"
-      - "CHENGHAO QUAN (chquan@dogu.xyz, operator)"
+      - "CHENGHAO QUAN (113410044+chquandogong@users.noreply.github.com, operator)"
     change_type: "feat"
     motivation_type: "implementation"
     persistence: "permanent"
@@ -760,7 +760,7 @@ timeline:
     author: "Claude Code (claude:1:main, Sonnet 4.6)"
     contributors:
       - "Codex (codex:1:review, Phase-3A gate-open cross-check)"
-      - "CHENGHAO QUAN (chquan@dogu.xyz, operator)"
+      - "CHENGHAO QUAN (113410044+chquandogong@users.noreply.github.com, operator)"
     change_type: "fix"
     motivation_type: "reviewer-driven"
     persistence: "permanent"
@@ -868,7 +868,7 @@ timeline:
     date: "2026-04-21"
     author: "Claude Code (claude:1:main, Sonnet 4.6)"
     contributors:
-      - "CHENGHAO QUAN (chquan@dogu.xyz, operator)"
+      - "CHENGHAO QUAN (113410044+chquandogong@users.noreply.github.com, operator)"
     change_type: "feat"
     motivation_type: "implementation"
     persistence: "permanent"
@@ -958,7 +958,7 @@ timeline:
     author: "Claude Code (claude:1:main, Opus 4.7 1M)"
     contributors:
       - "Gemini (gemini:1:research, Phase-3B retry review — flagged G-2 incomplete)"
-      - "CHENGHAO QUAN (chquan@dogu.xyz, operator)"
+      - "CHENGHAO QUAN (113410044+chquandogong@users.noreply.github.com, operator)"
     change_type: "fix"
     motivation_type: "reviewer-driven"
     persistence: "permanent"
@@ -1046,7 +1046,7 @@ timeline:
     date: "2026-04-21"
     author: "Claude Code (claude:1:main, Opus 4.7 1M)"
     contributors:
-      - "CHENGHAO QUAN (chquan@dogu.xyz, operator)"
+      - "CHENGHAO QUAN (113410044+chquandogong@users.noreply.github.com, operator)"
     change_type: "fix"
     motivation_type: "reviewer-driven"
     persistence: "permanent"
@@ -1144,7 +1144,7 @@ timeline:
     author: "Claude Code (claude:1:main, Opus 4.7 1M)"
     contributors:
       - "Codex (codex:1:review, v1.7.2 review — flagged two warnings closed by this round)"
-      - "CHENGHAO QUAN (chquan@dogu.xyz, operator)"
+      - "CHENGHAO QUAN (113410044+chquandogong@users.noreply.github.com, operator)"
     change_type: "fix"
     motivation_type: "reviewer-driven"
     persistence: "permanent"
@@ -1277,7 +1277,7 @@ timeline:
     contributors:
       - "Codex (codex:1:review, v1.7.3 review — flagged the live-ledger contradiction closed by this round)"
       - "Gemini (gemini:1:research, v1.7.3 review — pass / 적극 승인, noted in CURRENT_STATE.md)"
-      - "CHENGHAO QUAN (chquan@dogu.xyz, operator)"
+      - "CHENGHAO QUAN (113410044+chquandogong@users.noreply.github.com, operator)"
     change_type: "fix"
     motivation_type: "reviewer-driven"
     persistence: "permanent"
@@ -1386,7 +1386,7 @@ timeline:
     contributors:
       - "Codex (codex:1:review, v1.7.4 review — flagged the missing Gemini review artifacts that this round backfills)"
       - "Gemini (gemini:1:research, v1.7.3 review source — pass / 적극 승인 verdict now archived in both .docs/gemini and .mission/evals)"
-      - "CHENGHAO QUAN (chquan@dogu.xyz, operator)"
+      - "CHENGHAO QUAN (113410044+chquandogong@users.noreply.github.com, operator)"
     change_type: "fix"
     motivation_type: "reviewer-driven"
     persistence: "permanent"
@@ -1510,7 +1510,7 @@ timeline:
     author: "Claude Code (claude:1:main, Opus 4.7 1M)"
     contributors:
       - "Codex (codex:1:review, v1.7.5 review — flagged the missing Scope-reduction suggestions section closed by this round)"
-      - "CHENGHAO QUAN (chquan@dogu.xyz, operator)"
+      - "CHENGHAO QUAN (113410044+chquandogong@users.noreply.github.com, operator)"
     change_type: "fix"
     motivation_type: "reviewer-driven"
     persistence: "permanent"
@@ -1628,7 +1628,7 @@ timeline:
     date: "2026-04-21"
     author: "Claude Code (claude:1:main, Opus 4.7 1M)"
     contributors:
-      - "CHENGHAO QUAN (chquan@dogu.xyz, operator)"
+      - "CHENGHAO QUAN (113410044+chquandogong@users.noreply.github.com, operator)"
     change_type: "feature"
     motivation_type: "implementation"
     persistence: "permanent"
@@ -1785,7 +1785,7 @@ timeline:
     contributors:
       - "Codex (codex:1:review, v1.8.0 P4-1 review — flagged finding #1 closed by this round)"
       - "Gemini (gemini:1:research, v1.8.0 P4-1 review — pass / 적극 승인; narrative + mirror artifacts backfilled in this round)"
-      - "CHENGHAO QUAN (chquan@dogu.xyz, operator)"
+      - "CHENGHAO QUAN (113410044+chquandogong@users.noreply.github.com, operator)"
     change_type: "fix"
     motivation_type: "reviewer-driven"
     persistence: "permanent"
@@ -1953,7 +1953,7 @@ timeline:
     date: "2026-04-21"
     author: "Claude Code (claude:1:main, Opus 4.7 1M)"
     contributors:
-      - "CHENGHAO QUAN (chquan@dogu.xyz, operator)"
+      - "CHENGHAO QUAN (113410044+chquandogong@users.noreply.github.com, operator)"
     change_type: "feature"
     motivation_type: "implementation"
     persistence: "permanent"
@@ -2106,7 +2106,7 @@ timeline:
     date: "2026-04-21"
     author: "Claude Code (claude:1:main, Opus 4.7 1M)"
     contributors:
-      - "CHENGHAO QUAN (chquan@dogu.xyz, operator)"
+      - "CHENGHAO QUAN (113410044+chquandogong@users.noreply.github.com, operator)"
     change_type: "feature"
     motivation_type: "implementation"
     persistence: "permanent"
@@ -2250,7 +2250,7 @@ timeline:
     date: "2026-04-21"
     author: "Claude Code (claude:1:main, Opus 4.7 1M)"
     contributors:
-      - "CHENGHAO QUAN (chquan@dogu.xyz, operator)"
+      - "CHENGHAO QUAN (113410044+chquandogong@users.noreply.github.com, operator)"
     change_type: "feature"
     motivation_type: "implementation"
     persistence: "permanent"
@@ -2379,7 +2379,7 @@ timeline:
     contributors:
       - "Codex (codex:1:review, v1.8.4 P4-4 review — flagged both findings closed by this round)"
       - "Gemini (gemini:1:research, v1.8.4 P4-4 review via local CLI headless run — confirmed the commit_attribution risk independently)"
-      - "CHENGHAO QUAN (chquan@dogu.xyz, operator)"
+      - "CHENGHAO QUAN (113410044+chquandogong@users.noreply.github.com, operator)"
     change_type: "fix"
     motivation_type: "reviewer-driven"
     persistence: "permanent"
@@ -2533,7 +2533,7 @@ timeline:
     contributors:
       - "Codex (codex:1:review, v1.8.5-confirm review — flagged both prose-drift warnings closed by this round)"
       - "Gemini (gemini:1:research, v1.8.5-confirm review — pass / 최종 승인; did not flag prose drift, but does not contradict Codex's flag)"
-      - "CHENGHAO QUAN (chquan@dogu.xyz, operator)"
+      - "CHENGHAO QUAN (113410044+chquandogong@users.noreply.github.com, operator)"
     change_type: "fix"
     motivation_type: "reviewer-driven"
     persistence: "permanent"
@@ -2660,7 +2660,7 @@ timeline:
     date: "2026-04-21"
     author: "Claude Code (claude:1:main, Opus 4.7 1M)"
     contributors:
-      - "CHENGHAO QUAN (chquan@dogu.xyz, operator)"
+      - "CHENGHAO QUAN (113410044+chquandogong@users.noreply.github.com, operator)"
     change_type: "feature"
     motivation_type: "implementation"
     persistence: "permanent"
@@ -2798,7 +2798,7 @@ timeline:
     date: "2026-04-21"
     author: "Claude Code (claude:1:main, Opus 4.7 1M)"
     contributors:
-      - "CHENGHAO QUAN (chquan@dogu.xyz, operator)"
+      - "CHENGHAO QUAN (113410044+chquandogong@users.noreply.github.com, operator)"
     change_type: "feature"
     motivation_type: "implementation"
     persistence: "permanent"
@@ -2947,7 +2947,7 @@ timeline:
     date: "2026-04-21"
     author: "Claude Code (claude:1:main, Opus 4.7 1M)"
     contributors:
-      - "CHENGHAO QUAN (chquan@dogu.xyz, operator)"
+      - "CHENGHAO QUAN (113410044+chquandogong@users.noreply.github.com, operator)"
     change_type: "feature"
     motivation_type: "implementation"
     persistence: "permanent"
@@ -3113,7 +3113,7 @@ timeline:
     contributors:
       - "Codex (codex:1:review, v1.8.9 P4-7 review — flagged both findings closed by this round)"
       - "Gemini (gemini:1:research, v1.8.9 P4-7 review — pass; did not flag the save_memory surface mismatch, but Codex's evidence against Gemini official docs is conclusive)"
-      - "CHENGHAO QUAN (chquan@dogu.xyz, operator)"
+      - "CHENGHAO QUAN (113410044+chquandogong@users.noreply.github.com, operator)"
     change_type: "fix"
     motivation_type: "reviewer-driven"
     persistence: "permanent"
@@ -3243,7 +3243,7 @@ timeline:
     contributors:
       - "Codex (codex:1:review, v1.8.10 confirm review — flagged the single warning closed by this round; also re-confirmed v1.8.9 risk and two of three v1.8.10 prose fixes)"
       - "Gemini (gemini:1:research, v1.8.10 confirm review — approve; did not flag the two additional profiles.rs drifts but approved the round overall; Codex's targeted sweep of neighboring comments caught what the narrative pass missed)"
-      - "CHENGHAO QUAN (chquan@dogu.xyz, operator)"
+      - "CHENGHAO QUAN (113410044+chquandogong@users.noreply.github.com, operator)"
     change_type: "fix"
     motivation_type: "reviewer-driven"
     persistence: "permanent"
@@ -3315,7 +3315,7 @@ timeline:
     semantic_version: "1.8.12"
     change_sequence: 28
     date: "2026-04-22"
-    author: "CHENGHAO QUAN (chquan@dogu.xyz)"
+    author: "CHENGHAO QUAN (113410044+chquandogong@users.noreply.github.com)"
     contributors:
       - "Claude Code"
       - "Codex"
@@ -3402,7 +3402,7 @@ timeline:
     contributors:
       - "Codex (codex:1:review, v1.8.8 P4-6 review flagged `--approval-mode = default` as a non-blocker positive-form alternative — this revision addresses that non-blocker; also due to confirm the v1.8.13 changes)"
       - "Gemini (gemini:1:research, v1.8.8 P4-6 review concurred that both representations are honest and noted the positive-form upgrade was optional; also due to confirm the v1.8.13 changes)"
-      - "CHENGHAO QUAN (chquan@dogu.xyz, operator — approved reconciliation onto the v1.8.12 shared-verification contract as v1.8.13 rather than overwriting v1.8.12)"
+      - "CHENGHAO QUAN (113410044+chquandogong@users.noreply.github.com, operator — approved reconciliation onto the v1.8.12 shared-verification contract as v1.8.13 rather than overwriting v1.8.12)"
     change_type: "feature-fix"
     motivation_type: "reviewer-driven"
     persistence: "permanent"
@@ -3526,7 +3526,7 @@ timeline:
     contributors:
       - "Codex (codex:1:review, v1.8.13 confirm re-review of 92f477e — verdict `approve`, 0 must-fix findings; optional non-blocking note: Gemini CLI docs mark `--yolo` as deprecated in favor of `--approval-mode=yolo`, so the aggressive `gemini-script-low-token` lever could be normalized in a future touch)"
       - "Gemini (gemini:1:research, v1.8.13 confirm re-review of 92f477e — verdict `approve`, 0 findings, 0 scope-reduction suggestions; recommends opening Phase 5)"
-      - "CHENGHAO QUAN (chquan@dogu.xyz, operator — requested the re-review round on v1.8.13 per change_sequence 29 follow-up)"
+      - "CHENGHAO QUAN (113410044+chquandogong@users.noreply.github.com, operator — requested the re-review round on v1.8.13 per change_sequence 29 follow-up)"
     change_type: "gate-archive"
     motivation_type: "gate-closure"
     persistence: "permanent"
@@ -3614,7 +3614,7 @@ timeline:
     date: "2026-04-22"
     author: "Claude Code (claude:1:main, Opus 4.7 1M)"
     contributors:
-      - "CHENGHAO QUAN (chquan@dogu.xyz, operator — approved scaffolding-first approach over a larger end-to-end P5-1 in the same slice)"
+      - "CHENGHAO QUAN (113410044+chquandogong@users.noreply.github.com, operator — approved scaffolding-first approach over a larger end-to-end P5-1 in the same slice)"
     change_type: "feature"
     motivation_type: "phase-opening"
     persistence: "permanent"
@@ -3749,7 +3749,7 @@ timeline:
     contributors:
       - "Codex (codex:1:review, v1.9.0 P5-1 confirm re-review of 1d50166 — verdict `approve`, 0 must-fix findings; 3 forward-looking TODOs for P5-2/P5-3 design captured below)"
       - "Gemini (gemini:1:research, v1.9.0 P5-1 confirm re-review of 1d50166 — verdict `approve`, 0 findings, 0 scope-reduction suggestions; 2 TODOs for P5-2 UX)"
-      - "CHENGHAO QUAN (chquan@dogu.xyz, operator — requested the re-review round on v1.9.0 per change_sequence 31 follow-up)"
+      - "CHENGHAO QUAN (113410044+chquandogong@users.noreply.github.com, operator — requested the re-review round on v1.9.0 per change_sequence 31 follow-up)"
     change_type: "gate-archive"
     motivation_type: "gate-closure"
     persistence: "permanent"
@@ -3863,7 +3863,7 @@ timeline:
     date: "2026-04-22"
     author: "Claude Code (claude:1:main, Opus 4.7 1M)"
     contributors:
-      - "CHENGHAO QUAN (chquan@dogu.xyz, operator — approved the narrow P5-2 scope: first producer + confirmation UX only, no tmux send-keys)"
+      - "CHENGHAO QUAN (113410044+chquandogong@users.noreply.github.com, operator — approved the narrow P5-2 scope: first producer + confirmation UX only, no tmux send-keys)"
       - "Codex v1.9.0 confirm review — the scope-reduction guidance ('keep P5-2 equally narrow: one producer + confirmation UX before any executor path') directly shapes this slice"
       - "Gemini v1.9.0 confirm review — the UX TODO ('TUI accept button consults EffectRunner::permit; hide in ObserveOnly') is closed in this slice"
     change_type: "feature"
@@ -4003,7 +4003,7 @@ timeline:
     contributors:
       - "Codex (codex:1:review, v1.9.2 P5-2 confirm re-review of 40975ae — verdict `approve`, 0 must-fix findings; 3 P5-3 TODOs — two carry-forward from v1.9.1, one optional help/footer polish)"
       - "Gemini (gemini:1:research, v1.9.2 P5-2 confirm re-review of 40975ae — verdict `approve`, 0 must-fix findings, 0 scope-reduction suggestions; 3 P5-3 TODOs for executor + disambiguation + audit structuring)"
-      - "CHENGHAO QUAN (chquan@dogu.xyz, operator — requested the re-review round on v1.9.2 per change_sequence 33 follow-up)"
+      - "CHENGHAO QUAN (113410044+chquandogong@users.noreply.github.com, operator — requested the re-review round on v1.9.2 per change_sequence 33 follow-up)"
     change_type: "gate-archive"
     motivation_type: "gate-closure"
     persistence: "permanent"
@@ -4120,7 +4120,7 @@ timeline:
     date: "2026-04-22"
     author: "Claude Code (claude:1:main, Sonnet 4.6)"
     contributors:
-      - "CHENGHAO QUAN (chquan@dogu.xyz, operator)"
+      - "CHENGHAO QUAN (113410044+chquandogong@users.noreply.github.com, operator)"
     change_type: "feature"
     motivation_type: "implementation"
     persistence: "permanent"
@@ -4241,7 +4241,7 @@ timeline:
     contributors:
       - "Gemini (gemini:1:research, v1.10.0 confirm re-review of 74c58c8 — verdict `approve-with-fixes`, 3 warning must-fix findings; all three closed in this commit)"
       - "Codex (codex:1:review, v1.10.0 confirm re-review of 74c58c8 — verdict `approve`, 0 must-fix findings; 3 optional polish TODOs)"
-      - "CHENGHAO QUAN (chquan@dogu.xyz, operator — chose option A: apply all three Gemini fixes in a single combined remediation + confirm-archive round rather than a two-commit split)"
+      - "CHENGHAO QUAN (113410044+chquandogong@users.noreply.github.com, operator — chose option A: apply all three Gemini fixes in a single combined remediation + confirm-archive round rather than a two-commit split)"
     change_type: "remediation-and-archive"
     motivation_type: "reviewer-driven"
     persistence: "permanent"
@@ -4370,7 +4370,7 @@ timeline:
     author: "Claude Code (claude:1:main, Opus 4.7 1M)"
     contributors:
       - "Codex (codex:1:review, v1.9.2 + v1.10.0 optional UX TODO — 'surface `p` / `d` in global help/footer when that UI surface is next touched')"
-      - "CHENGHAO QUAN (chquan@dogu.xyz, operator — chose this polish slice as P5-4 scope)"
+      - "CHENGHAO QUAN (113410044+chquandogong@users.noreply.github.com, operator — chose this polish slice as P5-4 scope)"
     change_type: "polish"
     motivation_type: "reviewer-driven"
     persistence: "permanent"
@@ -4483,7 +4483,7 @@ timeline:
     contributors:
       - "Codex (codex:1:review, v1.10.2 confirm re-review of eec8295 — verdict `approve-with-fixes`, 1 warning-severity finding on the p help copy; finding closed in this commit)"
       - "Gemini (gemini:1:research, v1.10.2 confirm re-review of eec8295 — verdict `approve`, 0 must-fix findings; 1 non-blocking TODO: link audit-kind names to the AuditEventKind enum via Display/AsRef<str> for compile-time safety)"
-      - "CHENGHAO QUAN (chquan@dogu.xyz, operator — requested confirm-review on v1.10.2 despite the pure-polish nature of the slice, following the pattern of v1.9.1 / v1.9.3 / v1.8.14)"
+      - "CHENGHAO QUAN (113410044+chquandogong@users.noreply.github.com, operator — requested confirm-review on v1.10.2 despite the pure-polish nature of the slice, following the pattern of v1.9.1 / v1.9.3 / v1.8.14)"
     change_type: "remediation-and-archive"
     motivation_type: "reviewer-driven"
     persistence: "permanent"
@@ -4617,7 +4617,7 @@ timeline:
     contributors:
       - "Codex (codex:1:review, v1.10.2 §9 forward-watch TODO — `store/audit` string-contract test for kind_to_str vocabulary)"
       - "Gemini (gemini:1:research, v1.10.2 #10 forward-watch TODO — Display/AsRef<str> on AuditEventKind for compile-time safety)"
-      - "CHENGHAO QUAN (chquan@dogu.xyz, operator — chose this cleanup over Phase 6 opening or a pause)"
+      - "CHENGHAO QUAN (113410044+chquandogong@users.noreply.github.com, operator — chose this cleanup over Phase 6 opening or a pause)"
     change_type: "refactor-cleanup"
     motivation_type: "reviewer-driven"
     persistence: "permanent"
@@ -4741,7 +4741,7 @@ timeline:
     contributors:
       - "Codex (codex:1:review, v1.10.4 confirm approve + 2 optional non-blocking TODOs — #1 parse_kind round-trip test + #2 `{:?}` Debug parity lock; both adopted here)"
       - "Gemini (gemini:1:research, v1.10.4 confirm approve + 1 optional future-slice TODO — migrate UI help prose to AuditEventKind::Display splicing; adopted here)"
-      - "CHENGHAO QUAN (chquan@dogu.xyz, operator — chose the combined v1.10.5 bundle over a two-commit split)"
+      - "CHENGHAO QUAN (113410044+chquandogong@users.noreply.github.com, operator — chose the combined v1.10.5 bundle over a two-commit split)"
     change_type: "remediation-and-archive"
     motivation_type: "reviewer-driven"
     persistence: "permanent"
@@ -4881,7 +4881,7 @@ timeline:
     date: "2026-04-23"
     author: "Claude Code (claude:1:main, Opus 4.7 1M)"
     contributors:
-      - "CHENGHAO QUAN (chquan@dogu.xyz, operator — requested two specific polishes: help overlay indentation + footer version badge from git instead of CARGO_PKG_VERSION)"
+      - "CHENGHAO QUAN (113410044+chquandogong@users.noreply.github.com, operator — requested two specific polishes: help overlay indentation + footer version badge from git instead of CARGO_PKG_VERSION)"
     change_type: "ux-polish"
     motivation_type: "operator-driven"
     persistence: "permanent"
@@ -4981,7 +4981,7 @@ timeline:
     date: "2026-04-23"
     author: "Claude Code (claude:1:main, Opus 4.7 1M)"
     contributors:
-      - "CHENGHAO QUAN (chquan@dogu.xyz, operator — reported two gaps with v1.10.6: the p/d help rows still looked un-indented because the long description wrapped flush-left, and the footer kept showing the short SHA because the repo had no git tags)"
+      - "CHENGHAO QUAN (113410044+chquandogong@users.noreply.github.com, operator — reported two gaps with v1.10.6: the p/d help rows still looked un-indented because the long description wrapped flush-left, and the footer kept showing the short SHA because the repo had no git tags)"
     change_type: "ux-polish"
     motivation_type: "operator-driven"
     persistence: "permanent"
@@ -5109,7 +5109,7 @@ timeline:
     date: "2026-04-23"
     author: "Claude Code (claude:1:main, Opus 4.7 1M)"
     contributors:
-      - "CHENGHAO QUAN (chquan@dogu.xyz, operator — follow-up on v1.10.7: 'bullet Line도 들여쓰기 해줘' — the shallow 4-space bullet indent wasn't nested enough visually)"
+      - "CHENGHAO QUAN (113410044+chquandogong@users.noreply.github.com, operator — follow-up on v1.10.7: 'bullet Line도 들여쓰기 해줘' — the shallow 4-space bullet indent wasn't nested enough visually)"
     change_type: "ux-polish"
     motivation_type: "operator-driven"
     persistence: "permanent"
@@ -5486,7 +5486,7 @@ timeline:
     date: "2026-04-23"
     author: "Claude Code (claude:1:main, Opus 4.7 1M)"
     contributors:
-      - "CHENGHAO QUAN (chquan@dogu.xyz, operator — flagged that help-overlay text wraps flush-left at narrow viewports)"
+      - "CHENGHAO QUAN (113410044+chquandogong@users.noreply.github.com, operator — flagged that help-overlay text wraps flush-left at narrow viewports)"
     change_type: "ux-polish"
     motivation_type: "operator-driven"
     persistence: "permanent"
@@ -5832,7 +5832,7 @@ timeline:
       audit-DB volume was actively saturating local storage; emergency
       release skips one round of cross-check by design and the deferral
       is documented inline.
-    triggered_by: "Operator report (chquan@dogu.xyz, 2026-04-24): 'claude code pane에서 사용자 입력/판단을 대기하고 있는 것을 이벤트로 못 보여주는 것 같고, claude/codex/gemini 상태 정보들이 제대로 보여지는 것 같지는 않습니다.'"
+    triggered_by: "Operator report (113410044+chquandogong@users.noreply.github.com, 2026-04-24): 'claude code pane에서 사용자 입력/판단을 대기하고 있는 것을 이벤트로 못 보여주는 것 같고, claude/codex/gemini 상태 정보들이 제대로 보여지는 것 같지는 않습니다.'"
     issue_or_context: >
       All 332 pre-existing tests passed against synthetic fixtures
       (e.g. 'Press ENTER to continue', 'this action requires approval
@@ -6086,7 +6086,7 @@ timeline:
     date: "2026-04-25"
     author: "Claude Code (claude:1:main, Sonnet 4.6)"
     contributors:
-      - "CHENGHAO QUAN (chquan@dogu.xyz, operator)"
+      - "CHENGHAO QUAN (113410044+chquandogong@users.noreply.github.com, operator)"
     change_type: "remediation"
     motivation_type: "production-smoke-test-finding"
     persistence: "permanent"
@@ -6150,7 +6150,7 @@ timeline:
     date: "2026-04-25"
     author: "Claude Code (claude:1:main, Opus 4.7 1M)"
     contributors:
-      - "CHENGHAO QUAN (chquan@dogu.xyz, operator)"
+      - "CHENGHAO QUAN (113410044+chquandogong@users.noreply.github.com, operator)"
     change_type: "feature"
     motivation_type: "operator-pain-point-resolution + reviewer-must-fix-remediation"
     persistence: "permanent"
@@ -6267,7 +6267,7 @@ timeline:
     date: "2026-04-25"
     author: "Claude Code (claude:1:main, Opus 4.7 1M)"
     contributors:
-      - "CHENGHAO QUAN (chquan@dogu.xyz, operator) — operator-usage finding + parallel implementation/doc edits"
+      - "CHENGHAO QUAN (113410044+chquandogong@users.noreply.github.com, operator) — operator-usage finding + parallel implementation/doc edits"
     change_type: "patch"
     motivation_type: "operator-usage-finding"
     persistence: "permanent"
@@ -6356,7 +6356,7 @@ timeline:
     date: "2026-04-25"
     author: "Codex (codex:review, GPT-5)"
     contributors:
-      - "CHENGHAO QUAN (chquan@dogu.xyz, operator) — UX request: make state changes immediately recognizable in panes"
+      - "CHENGHAO QUAN (113410044+chquandogong@users.noreply.github.com, operator) — UX request: make state changes immediately recognizable in panes"
     change_type: "patch"
     motivation_type: "operator-ux-finding"
     persistence: "permanent"
@@ -6426,7 +6426,7 @@ timeline:
     date: "2026-04-25"
     author: "Codex (codex:review, GPT-5)"
     contributors:
-      - "CHENGHAO QUAN (chquan@dogu.xyz, operator) — production finding: Claude `/status` remains fullscreen and blocks the next command"
+      - "CHENGHAO QUAN (113410044+chquandogong@users.noreply.github.com, operator) — production finding: Claude `/status` remains fullscreen and blocks the next command"
     change_type: "patch"
     motivation_type: "operator-usage-finding"
     persistence: "permanent"
@@ -6493,7 +6493,7 @@ timeline:
     date: "2026-04-25"
     author: "Codex (codex:review, GPT-5)"
     contributors:
-      - "CHENGHAO QUAN (chquan@dogu.xyz, operator) — UX finding: state changes are visible only when the pane is not selected"
+      - "CHENGHAO QUAN (113410044+chquandogong@users.noreply.github.com, operator) — UX finding: state changes are visible only when the pane is not selected"
     change_type: "patch"
     motivation_type: "operator-ux-finding"
     persistence: "permanent"
@@ -6552,7 +6552,7 @@ timeline:
     date: "2026-04-25"
     author: "Codex (codex:review, GPT-5)"
     contributors:
-      - "CHENGHAO QUAN (chquan@dogu.xyz, operator) — operator-usage finding: Claude `/status` works; Claude/Gemini runtime sources should rotate on each `u` press"
+      - "CHENGHAO QUAN (113410044+chquandogong@users.noreply.github.com, operator) — operator-usage finding: Claude `/status` works; Claude/Gemini runtime sources should rotate on each `u` press"
     change_type: "patch"
     motivation_type: "operator-usage-finding"
     persistence: "permanent"
@@ -6630,7 +6630,7 @@ timeline:
     date: "2026-04-25"
     author: "Codex (codex:review, GPT-5)"
     contributors:
-      - "CHENGHAO QUAN (chquan@dogu.xyz, operator) — UX finding: state changes are still hard to notice while the pane is selected"
+      - "CHENGHAO QUAN (113410044+chquandogong@users.noreply.github.com, operator) — UX finding: state changes are still hard to notice while the pane is selected"
     change_type: "patch"
     motivation_type: "operator-ux-finding"
     persistence: "permanent"
@@ -6693,7 +6693,7 @@ timeline:
     date: "2026-04-25"
     author: "Claude Code (claude:1:main, Opus 4.7 1M)"
     contributors:
-      - "CHENGHAO QUAN (chquan@dogu.xyz, operator)"
+      - "CHENGHAO QUAN (113410044+chquandogong@users.noreply.github.com, operator)"
     change_type: "feature"
     motivation_type: "backlog-resolution"
     persistence: "permanent"
@@ -6767,7 +6767,7 @@ timeline:
     date: "2026-04-25"
     author: "Claude Code (claude:1:main, Opus 4.7 1M)"
     contributors:
-      - "CHENGHAO QUAN (chquan@dogu.xyz, operator)"
+      - "CHENGHAO QUAN (113410044+chquandogong@users.noreply.github.com, operator)"
     change_type: "feature"
     motivation_type: "backlog-resolution"
     persistence: "permanent"
@@ -6845,7 +6845,7 @@ timeline:
     date: "2026-04-25"
     author: "Claude Code (claude:1:main, Opus 4.7 1M)"
     contributors:
-      - "CHENGHAO QUAN (chquan@dogu.xyz, operator)"
+      - "CHENGHAO QUAN (113410044+chquandogong@users.noreply.github.com, operator)"
     change_type: "patch"
     motivation_type: "backlog-resolution"
     persistence: "permanent"
@@ -6921,7 +6921,7 @@ timeline:
     author: "Codex (review pane)"
     contributors:
       - "Claude Code (claude:1:main, v1.15.8/v1.15.9 author)"
-      - "CHENGHAO QUAN (chquan@dogu.xyz, operator)"
+      - "CHENGHAO QUAN (113410044+chquandogong@users.noreply.github.com, operator)"
     change_type: "patch"
     motivation_type: "review-remediation"
     persistence: "permanent"
@@ -6983,7 +6983,7 @@ timeline:
     date: "2026-04-25"
     author: "Claude Code (claude:1:main, Opus 4.7 1M)"
     contributors:
-      - "CHENGHAO QUAN (chquan@dogu.xyz, operator)"
+      - "CHENGHAO QUAN (113410044+chquandogong@users.noreply.github.com, operator)"
     change_type: "feature"
     motivation_type: "operator-visibility"
     persistence: "permanent"
@@ -7063,7 +7063,7 @@ timeline:
     author: "Codex (review pane)"
     contributors:
       - "Claude Code (claude:1:main, v1.15.11 author)"
-      - "CHENGHAO QUAN (chquan@dogu.xyz, operator)"
+      - "CHENGHAO QUAN (113410044+chquandogong@users.noreply.github.com, operator)"
     change_type: "patch"
     motivation_type: "review-remediation"
     persistence: "permanent"
@@ -7136,7 +7136,7 @@ timeline:
     date: "2026-04-27"
     author: "Claude Code (claude:1:main, Opus 4.7 1M)"
     contributors:
-      - "CHENGHAO QUAN (chquan@dogu.xyz, operator) — directed verification of Codex `/statusline` and Gemini `/footer` semantics"
+      - "CHENGHAO QUAN (113410044+chquandogong@users.noreply.github.com, operator) — directed verification of Codex `/statusline` and Gemini `/footer` semantics"
     change_type: "feature"
     motivation_type: "backlog-resolution + operator-directed-research"
     persistence: "permanent"
@@ -7225,7 +7225,7 @@ timeline:
     date: "2026-04-27"
     author: "Claude Code (claude:1:main, Opus 4.7 1M)"
     contributors:
-      - "CHENGHAO QUAN (chquan@dogu.xyz, operator) — autonomous follow-up authorisation"
+      - "CHENGHAO QUAN (113410044+chquandogong@users.noreply.github.com, operator) — autonomous follow-up authorisation"
     change_type: "feature"
     motivation_type: "operator-visibility"
     persistence: "permanent"
@@ -7302,7 +7302,7 @@ timeline:
     date: "2026-04-27"
     author: "Claude Code (claude:1:main, Opus 4.7 1M)"
     contributors:
-      - "CHENGHAO QUAN (chquan@dogu.xyz, operator) — autonomous follow-up authorisation"
+      - "CHENGHAO QUAN (113410044+chquandogong@users.noreply.github.com, operator) — autonomous follow-up authorisation"
     change_type: "patch"
     motivation_type: "ui-consistency"
     persistence: "permanent"
@@ -7375,7 +7375,7 @@ timeline:
     date: "2026-04-27"
     author: "Claude Code (claude:1:main, Opus 4.7 1M)"
     contributors:
-      - "CHENGHAO QUAN (chquan@dogu.xyz, operator) — 'threshold 등 provider별 값 설정 메뉴 + 권장 default'"
+      - "CHENGHAO QUAN (113410044+chquandogong@users.noreply.github.com, operator) — 'threshold 등 provider별 값 설정 메뉴 + 권장 default'"
     change_type: "feature"
     motivation_type: "operator-configurability"
     persistence: "permanent"
@@ -7462,7 +7462,7 @@ timeline:
     date: "2026-04-27"
     author: "Claude Code (claude:1:main, Opus 4.7 1M)"
     contributors:
-      - "CHENGHAO QUAN (chquan@dogu.xyz, operator) — '잔여 패턴도 같은 방식으로 적용'"
+      - "CHENGHAO QUAN (113410044+chquandogong@users.noreply.github.com, operator) — '잔여 패턴도 같은 방식으로 적용'"
     change_type: "feature"
     motivation_type: "operator-configurability"
     persistence: "permanent"
@@ -7561,7 +7561,7 @@ timeline:
     date: "2026-04-25"
     author: "Claude Code (claude:1:main, Opus 4.7 1M)"
     contributors:
-      - "CHENGHAO QUAN (chquan@dogu.xyz, operator) — '방금 업데이트 된 threshold 값 등 설정은 창을 띄워 default값을 수정, 변경할 수 있도록 해줘'"
+      - "CHENGHAO QUAN (113410044+chquandogong@users.noreply.github.com, operator) — '방금 업데이트 된 threshold 값 등 설정은 창을 띄워 default값을 수정, 변경할 수 있도록 해줘'"
     change_type: "feature"
     motivation_type: "operator-configurability"
     persistence: "permanent"
@@ -7649,7 +7649,7 @@ timeline:
     date: "2026-04-25"
     author: "Claude Code (claude:1:main, Opus 4.7 1M)"
     contributors:
-      - "CHENGHAO QUAN (chquan@dogu.xyz, operator) — '새로 추가된 창에도 [x]를 추가하여, 마우스로 종료할 수 있도록 해줘'"
+      - "CHENGHAO QUAN (113410044+chquandogong@users.noreply.github.com, operator) — '새로 추가된 창에도 [x]를 추가하여, 마우스로 종료할 수 있도록 해줘'"
     change_type: "polish"
     motivation_type: "operator-ergonomics"
     persistence: "permanent"
@@ -7714,7 +7714,7 @@ timeline:
     date: "2026-04-27"
     author: "Codex (codex:1:review)"
     contributors:
-      - "CHENGHAO QUAN (chquan@dogu.xyz, operator) — requested synthesis of Claude/Codex/Gemini update plans and sequential execution"
+      - "CHENGHAO QUAN (113410044+chquandogong@users.noreply.github.com, operator) — requested synthesis of Claude/Codex/Gemini update plans and sequential execution"
     change_type: "feature"
     motivation_type: "operator-activation"
     persistence: "permanent"
@@ -12502,7 +12502,7 @@ timeline:
     date: 2026-04-28
     author: Codex (GPT-5.5)
     contributors:
-      - CHENGHAO QUAN (chquan@dogu.xyz, operator)
+      - CHENGHAO QUAN (113410044+chquandogong@users.noreply.github.com, operator)
     change_type: patch
     motivation_type: operator-live-regression
     persistence: permanent
@@ -12713,7 +12713,7 @@ timeline:
     date: 2026-04-28
     author: Codex (GPT-5.5)
     contributors:
-      - CHENGHAO QUAN (chquan@dogu.xyz, operator)
+      - CHENGHAO QUAN (113410044+chquandogong@users.noreply.github.com, operator)
     change_type: patch
     motivation_type: operator-live-regression
     persistence: permanent
@@ -13792,7 +13792,7 @@ timeline:
     semantic_version: 1.24.0
     change_sequence: 153
     date: 2026-04-29
-    author: CHENGHAO QUAN (chquan@dogu.xyz)
+    author: CHENGHAO QUAN (113410044+chquandogong@users.noreply.github.com)
     contributors:
       - Claude Code (main pane)
     change_type: feature
@@ -13912,7 +13912,7 @@ timeline:
     semantic_version: 1.25.0
     change_sequence: 154
     date: 2026-04-29
-    author: CHENGHAO QUAN (chquan@dogu.xyz)
+    author: CHENGHAO QUAN (113410044+chquandogong@users.noreply.github.com)
     contributors:
       - Claude Code (main pane)
     change_type: feature
@@ -14020,7 +14020,7 @@ timeline:
     semantic_version: 1.26.0
     change_sequence: 155
     date: 2026-04-29
-    author: CHENGHAO QUAN (chquan@dogu.xyz)
+    author: CHENGHAO QUAN (113410044+chquandogong@users.noreply.github.com)
     contributors:
       - Claude Code (main pane)
     change_type: feature
@@ -14123,7 +14123,7 @@ timeline:
     semantic_version: 1.27.0
     change_sequence: 156
     date: 2026-04-29
-    author: CHENGHAO QUAN (chquan@dogu.xyz)
+    author: CHENGHAO QUAN (113410044+chquandogong@users.noreply.github.com)
     contributors:
       - Claude Code (main pane)
     change_type: feature
@@ -14231,7 +14231,7 @@ timeline:
     semantic_version: 1.27.1
     change_sequence: 157
     date: 2026-04-28
-    author: CHENGHAO QUAN (chquan@dogu.xyz)
+    author: CHENGHAO QUAN (113410044+chquandogong@users.noreply.github.com)
     contributors:
       - Codex (review/fix pane)
     change_type: fix
@@ -14311,7 +14311,7 @@ timeline:
     semantic_version: 1.28.0
     change_sequence: 158
     date: 2026-04-29
-    author: CHENGHAO QUAN (chquan@dogu.xyz)
+    author: CHENGHAO QUAN (113410044+chquandogong@users.noreply.github.com)
     contributors:
       - Claude Code (main pane)
     change_type: feature
@@ -14426,7 +14426,7 @@ timeline:
     semantic_version: 1.29.0
     change_sequence: 159
     date: 2026-04-29
-    author: CHENGHAO QUAN (chquan@dogu.xyz)
+    author: CHENGHAO QUAN (113410044+chquandogong@users.noreply.github.com)
     contributors:
       - Claude Code (main pane)
     change_type: feature
@@ -14550,7 +14550,7 @@ timeline:
     semantic_version: 1.30.0
     change_sequence: 160
     date: 2026-04-29
-    author: CHENGHAO QUAN (chquan@dogu.xyz)
+    author: CHENGHAO QUAN (113410044+chquandogong@users.noreply.github.com)
     contributors:
       - Claude Code (main pane)
     change_type: feature
@@ -14717,7 +14717,7 @@ timeline:
     semantic_version: 1.31.0
     change_sequence: 161
     date: 2026-04-29
-    author: CHENGHAO QUAN (chquan@dogu.xyz)
+    author: CHENGHAO QUAN (113410044+chquandogong@users.noreply.github.com)
     contributors:
       - Claude Code (main pane)
     change_type: feature
@@ -14869,7 +14869,7 @@ timeline:
     semantic_version: 1.32.0
     change_sequence: 162
     date: 2026-04-29
-    author: CHENGHAO QUAN (chquan@dogu.xyz)
+    author: CHENGHAO QUAN (113410044+chquandogong@users.noreply.github.com)
     contributors:
       - Claude Code (main pane)
     change_type: feature
@@ -15052,7 +15052,7 @@ timeline:
     date: 2026-04-29
     author: OpenAI Codex (GPT-5.5)
     contributors:
-      - CHENGHAO QUAN (chquan@dogu.xyz)
+      - CHENGHAO QUAN (113410044+chquandogong@users.noreply.github.com)
     change_type: polish
     motivation_type: operator-feedback
     persistence: permanent
@@ -15130,7 +15130,7 @@ timeline:
     date: 2026-04-29
     author: OpenAI Codex (GPT-5.5)
     contributors:
-      - CHENGHAO QUAN (chquan@dogu.xyz)
+      - CHENGHAO QUAN (113410044+chquandogong@users.noreply.github.com)
     change_type: polish
     motivation_type: operator-feedback
     persistence: permanent
@@ -15229,7 +15229,7 @@ timeline:
     semantic_version: 1.33.0
     change_sequence: 165
     date: 2026-04-29
-    author: CHENGHAO QUAN (chquan@dogu.xyz)
+    author: CHENGHAO QUAN (113410044+chquandogong@users.noreply.github.com)
     contributors:
       - Claude Code (main pane)
     change_type: feature
@@ -15373,7 +15373,7 @@ timeline:
     semantic_version: 1.34.0
     change_sequence: 166
     date: 2026-04-29
-    author: CHENGHAO QUAN (chquan@dogu.xyz)
+    author: CHENGHAO QUAN (113410044+chquandogong@users.noreply.github.com)
     contributors:
       - Claude Code (main pane)
     change_type: feature
@@ -15534,7 +15534,7 @@ timeline:
     semantic_version: 1.35.0
     change_sequence: 167
     date: 2026-04-29
-    author: CHENGHAO QUAN (chquan@dogu.xyz)
+    author: CHENGHAO QUAN (113410044+chquandogong@users.noreply.github.com)
     contributors:
       - Claude Code (main pane)
     change_type: feature
@@ -15693,7 +15693,7 @@ timeline:
     semantic_version: 1.35.1
     change_sequence: 168
     date: 2026-04-29
-    author: CHENGHAO QUAN (chquan@dogu.xyz)
+    author: CHENGHAO QUAN (113410044+chquandogong@users.noreply.github.com)
     contributors:
       - Claude Code (main pane)
     change_type: polish
@@ -15887,7 +15887,7 @@ timeline:
     semantic_version: 1.35.2
     change_sequence: 169
     date: 2026-04-30
-    author: CHENGHAO QUAN (chquan@dogu.xyz)
+    author: CHENGHAO QUAN (113410044+chquandogong@users.noreply.github.com)
     contributors:
       - Claude Code (main pane, author)
       - Codex (cross-check reviewer, GPT-5.5)
@@ -16077,7 +16077,7 @@ timeline:
     semantic_version: 1.35.3
     change_sequence: 170
     date: 2026-04-30
-    author: CHENGHAO QUAN (chquan@dogu.xyz)
+    author: CHENGHAO QUAN (113410044+chquandogong@users.noreply.github.com)
     contributors:
       - Codex
     change_type: documentation
@@ -16160,7 +16160,7 @@ timeline:
     semantic_version: 1.36.0
     change_sequence: 171
     date: 2026-04-30
-    author: CHENGHAO QUAN (chquan@dogu.xyz)
+    author: CHENGHAO QUAN (113410044+chquandogong@users.noreply.github.com)
     contributors:
       - Claude (Opus 4.7 1M)
     change_type: refactor + release-pipeline + docs
@@ -16290,7 +16290,7 @@ timeline:
     semantic_version: 1.36.1
     change_sequence: 172
     date: 2026-04-30
-    author: CHENGHAO QUAN (chquan@dogu.xyz)
+    author: CHENGHAO QUAN (113410044+chquandogong@users.noreply.github.com)
     contributors:
       - Codex
     change_type: release hygiene + docs
@@ -16365,7 +16365,7 @@ timeline:
     semantic_version: 1.36.2
     change_sequence: 173
     date: 2026-04-30
-    author: CHENGHAO QUAN (chquan@dogu.xyz)
+    author: CHENGHAO QUAN (113410044+chquandogong@users.noreply.github.com)
     contributors:
       - Claude (Opus 4.7 1M)
       - Codex (cross-check, approve)
@@ -16485,7 +16485,7 @@ timeline:
     semantic_version: 1.36.3
     change_sequence: 174
     date: 2026-04-30
-    author: CHENGHAO QUAN (chquan@dogu.xyz)
+    author: CHENGHAO QUAN (113410044+chquandogong@users.noreply.github.com)
     contributors:
       - Claude (Opus 4.7 1M)
     change_type: release-pipeline + docs + ci-guard
@@ -16593,7 +16593,7 @@ timeline:
     semantic_version: 1.36.4
     change_sequence: 175
     date: 2026-04-30
-    author: CHENGHAO QUAN (chquan@dogu.xyz)
+    author: CHENGHAO QUAN (113410044+chquandogong@users.noreply.github.com)
     contributors:
       - Codex
     change_type: release-pipeline + supply-chain + docs
@@ -16699,7 +16699,7 @@ timeline:
     semantic_version: 1.36.5
     change_sequence: 176
     date: 2026-04-30
-    author: CHENGHAO QUAN (chquan@dogu.xyz)
+    author: CHENGHAO QUAN (113410044+chquandogong@users.noreply.github.com)
     contributors:
       - Codex
     change_type: release-pipeline + docs
@@ -16781,7 +16781,7 @@ timeline:
     semantic_version: 1.36.6
     change_sequence: 177
     date: 2026-04-30
-    author: CHENGHAO QUAN (chquan@dogu.xyz)
+    author: CHENGHAO QUAN (113410044+chquandogong@users.noreply.github.com)
     contributors:
       - Claude (Opus 4.7 1M)
     change_type: release-pipeline + ci + docs
@@ -16903,7 +16903,7 @@ timeline:
     semantic_version: 1.36.7
     change_sequence: 178
     date: 2026-04-30
-    author: CHENGHAO QUAN (chquan@dogu.xyz)
+    author: CHENGHAO QUAN (113410044+chquandogong@users.noreply.github.com)
     contributors:
       - Claude (Opus 4.7 1M)
       - Codex (cross-check, approve-with-fixes)
@@ -17040,7 +17040,7 @@ timeline:
     semantic_version: 1.36.8
     change_sequence: 179
     date: 2026-04-30
-    author: CHENGHAO QUAN (chquan@dogu.xyz)
+    author: CHENGHAO QUAN (113410044+chquandogong@users.noreply.github.com)
     contributors:
       - Claude (Opus 4.7 1M)
     change_type: ci-defect-closure + metadata + ledger-sync
@@ -17138,7 +17138,7 @@ timeline:
     semantic_version: 1.37.0
     change_sequence: 180
     date: 2026-04-30
-    author: CHENGHAO QUAN (chquan@dogu.xyz)
+    author: CHENGHAO QUAN (113410044+chquandogong@users.noreply.github.com)
     contributors:
       - Claude Code (main pane)
       - OpenAI Codex
@@ -17241,7 +17241,7 @@ timeline:
     semantic_version: 1.38.0
     change_sequence: 181
     date: 2026-05-04
-    author: CHENGHAO QUAN (chquan@dogu.xyz)
+    author: CHENGHAO QUAN (113410044+chquandogong@users.noreply.github.com)
     contributors:
       - Claude Code (Qmonster main pane, Opus 4.7 1M)
     change_type: minor-feature-release
@@ -17390,7 +17390,7 @@ timeline:
     semantic_version: 1.39.0
     change_sequence: 182
     date: 2026-05-04
-    author: CHENGHAO QUAN (chquan@dogu.xyz)
+    author: CHENGHAO QUAN (113410044+chquandogong@users.noreply.github.com)
     contributors:
       - Claude Code (Qmonster main pane, Opus 4.7 1M)
     change_type: minor-feature-release
@@ -17571,7 +17571,7 @@ timeline:
     semantic_version: 1.40.0
     change_sequence: 183
     date: 2026-05-06
-    author: CHENGHAO QUAN (chquan@dogu.xyz)
+    author: CHENGHAO QUAN (113410044+chquandogong@users.noreply.github.com)
     contributors:
       - Claude Code (Qmonster main pane, Opus 4.7 1M)
     change_type: minor-feature-release
@@ -17778,7 +17778,7 @@ timeline:
     semantic_version: 1.41.0
     change_sequence: 184
     date: 2026-05-06
-    author: CHENGHAO QUAN (chquan@dogu.xyz)
+    author: CHENGHAO QUAN (113410044+chquandogong@users.noreply.github.com)
     contributors:
       - Claude Code (Qmonster main pane, Opus 4.7 1M)
     change_type: minor-feature-release
@@ -17937,7 +17937,7 @@ timeline:
     semantic_version: 1.42.0
     change_sequence: 185
     date: 2026-05-06
-    author: CHENGHAO QUAN (chquan@dogu.xyz)
+    author: CHENGHAO QUAN (113410044+chquandogong@users.noreply.github.com)
     contributors:
       - Claude Code (Qmonster main pane, Sonnet 4.6)
     change_type: minor-feature-release
@@ -18087,7 +18087,7 @@ timeline:
     semantic_version: 1.43.0
     change_sequence: 186
     date: 2026-05-07
-    author: CHENGHAO QUAN (chquan@dogu.xyz)
+    author: CHENGHAO QUAN (113410044+chquandogong@users.noreply.github.com)
     contributors:
       - Claude Code (Qmonster main pane, Sonnet 4.6)
     change_type: minor-feature-release
@@ -22849,7 +22849,7 @@ timeline:
     semantic_version: "2.4.1"
     change_sequence: 217
     date: "2026-05-21"
-    author: "CHENGHAO QUAN (chquan@dogu.xyz)"
+    author: "CHENGHAO QUAN (113410044+chquandogong@users.noreply.github.com)"
     contributors:
       - "Claude Code (Opus 4.7 1M context)"
     change_type: "patch"
@@ -22982,7 +22982,7 @@ timeline:
     semantic_version: "2.5.0"
     change_sequence: 218
     date: "2026-06-29"
-    author: "CHENGHAO QUAN (chquan@dogu.xyz)"
+    author: "CHENGHAO QUAN (113410044+chquandogong@users.noreply.github.com)"
     contributors:
       - "Claude Code (Opus 4.8 1M context)"
     change_type: "minor"
@@ -23053,7 +23053,7 @@ timeline:
     semantic_version: "2.6.0"
     change_sequence: 219
     date: "2026-06-29"
-    author: "CHENGHAO QUAN (chquan@dogu.xyz)"
+    author: "CHENGHAO QUAN (113410044+chquandogong@users.noreply.github.com)"
     contributors:
       - "Claude Code (Opus 4.8 1M context)"
     change_type: "minor"
@@ -23122,7 +23122,7 @@ timeline:
     semantic_version: "2.7.0"
     change_sequence: 220
     date: "2026-06-29"
-    author: "CHENGHAO QUAN (chquan@dogu.xyz)"
+    author: "CHENGHAO QUAN (113410044+chquandogong@users.noreply.github.com)"
     contributors:
       - "Claude Code (Opus 4.8 1M context)"
     change_type: "minor"
@@ -23199,7 +23199,7 @@ timeline:
     semantic_version: "2.8.0"
     change_sequence: 221
     date: "2026-06-29"
-    author: "CHENGHAO QUAN (chquan@dogu.xyz)"
+    author: "CHENGHAO QUAN (113410044+chquandogong@users.noreply.github.com)"
     contributors:
       - "Claude Code (Opus 4.8 1M context)"
     change_type: "minor"
