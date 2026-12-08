@@ -2,7 +2,7 @@
 name = "qmonster"
 version = "3.2.0"
 edition = "2024"
-rust-version = "1.88"
+rust-version = "1.89"
 default-run = "qmonster"
 license = "MIT"
 
@@ -19,7 +19,7 @@ thiserror = "2"
 clap = { version = "4", features = ["derive"] }
 notify-rust = "4"
 directories = "5"
-rusqlite = { version = "0.39", features = ["bundled"] }
+rusqlite = { version = "0.43", features = ["bundled"] }
 chrono = { version = "0.4", features = ["serde"] }
 unicode-width = "0.1"
 

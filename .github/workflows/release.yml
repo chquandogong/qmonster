@@ -49,8 +49,8 @@ jobs:
 
       - name: Install Rust toolchain
         run: |
-          rustup toolchain install 1.88.0 --profile minimal
-          rustup default 1.88.0
+          rustup toolchain install 1.89.0 --profile minimal
+          rustup default 1.89.0
           rustup component add rustfmt clippy
 
       - name: Verify package version matches tag
@@ -77,7 +77,7 @@ jobs:
         # Defense-in-depth: ci.yml also runs this gate at PR time, but a
         # tag whose green CI predates a fresh RustSec advisory could
         # still publish without this. Pin the cargo-audit CLI install so
-        # its transitive deps stay compatible with the Rust 1.88 CI
+        # its transitive deps stay compatible with the Rust 1.89 CI
         # toolchain.
         run: cargo audit
 
